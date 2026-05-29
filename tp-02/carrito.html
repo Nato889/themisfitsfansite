@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda oficial de The Misfits. Remeras, hoodies y merchandise del horror punk. Envíos a todo el país.">
+    <meta name="keywords" content="The Misfits tienda, remeras horror punk, merchandise, Crimson Ghost, comprar ropa punk">
+    <title>The Misfits | Tienda</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Creepster&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">&#128128; The Misfits</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-md-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="productos.html">Discografía</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="integrantes.html">Integrantes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="legado.html">Legado</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="carrito.html">Tienda</a>
+                        </li>
+                        <li class="nav-item ms-md-1">
+                            <button class="btn btn-outline-danger btn-carrito-nav" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCarrito" aria-controls="offcanvasCarrito" aria-label="Ver carrito de compras">
+                                <i class="bi bi-bag"></i>
+                                <span id="contador-carrito">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Banner -->
+        <section class="banner-pagina" aria-label="Encabezado de la tienda">
+            <div class="container">
+                <h1>Tienda</h1>
+                <p>Merchandise oficial del horror punk</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumb -->
+        <nav aria-label="Ruta de navegación" class="breadcrumb-nav">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Tienda</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- Tienda -->
+        <section id="tienda" class="fade-in" style="position:relative">
+            <img src="img/sticker-07.gif" class="sticker-gif sticker-r d-none d-md-block" style="width:140px; top:24px; right:3%" alt="" aria-hidden="true">
+            <img src="img/sticker-08.gif" class="sticker-gif d-none d-md-block" style="width:120px; bottom:30px; left:2%" alt="" aria-hidden="true">
+            <div class="container">
+                <span class="tag tag-r">Envíos a todo el país</span>
+                <h2>Remeras &amp; Merch</h2>
+
+                <!-- Barra de filtros -->
+                <div class="filtros-bar" role="group" aria-label="Filtros de productos">
+                    <span class="filtros-label d-none d-md-inline">Filtrar:</span>
+
+                    <!-- Dropdown talle -->
+                    <div class="dropdown">
+                        <button class="btn btn-outline-danger dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="filtroTalleBtn">
+                            Talle
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="filtroTalleBtn">
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="todos">Todos</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="XS">XS</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="S">S</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="M">M</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="L">L</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="XL">XL</a></li>
+                            <li><a class="dropdown-item filtro-talle" href="#" data-talle="XXL">XXL</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Dropdown tipo -->
+                    <div class="dropdown">
+                        <button class="btn btn-outline-danger dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="filtroTipoBtn">
+                            Tipo
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="filtroTipoBtn">
+                            <li><a class="dropdown-item filtro-tipo" href="#" data-tipo="todos">Todos</a></li>
+                            <li><a class="dropdown-item filtro-tipo" href="#" data-tipo="remera">Remeras</a></li>
+                            <li><a class="dropdown-item filtro-tipo" href="#" data-tipo="hoodie">Hoodies</a></li>
+                            <li><a class="dropdown-item filtro-tipo" href="#" data-tipo="accesorio">Accesorios</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Dropdown ordenar -->
+                    <div class="dropdown ms-auto">
+                        <button class="btn btn-outline-danger dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="ordenarBtn">
+                            Ordenar por
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="ordenarBtn">
+                            <li><a class="dropdown-item ordenar-por" href="#" data-orden="destacados">Destacados</a></li>
+                            <li><a class="dropdown-item ordenar-por" href="#" data-orden="precio-asc">Precio: menor a mayor</a></li>
+                            <li><a class="dropdown-item ordenar-por" href="#" data-orden="precio-desc">Precio: mayor a menor</a></li>
+                            <li><a class="dropdown-item ordenar-por" href="#" data-orden="nombre">Nombre A–Z</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contador de resultados -->
+                <p class="mb-3" style="font-family:'Oswald',sans-serif; font-size:0.8rem; letter-spacing:1px; opacity:0.5; text-transform:uppercase">
+                    Mostrando <span id="contadorProductos">6</span> productos
+                </p>
+
+                <!-- Grid de productos -->
+                <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 list-unstyled" id="gridProductos">
+
+                    <li class="col producto-item" data-tipo="remera" data-precio="5000" data-nombre="Crimson Ghost Tee">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/walk-among-us-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/walk-among-us-tablet.jpg">
+                                <img src="img/walk-among-us-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Remera Crimson Ghost de The Misfits, diseño en negro con calavera">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Crimson Ghost Tee</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Remera / Negro</p>
+                                <p class="card-text">La calavera más icónica del punk. Remera unisex 100% algodón con estampado serigrafiado.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-stock">XS</span>
+                                    <span class="badge badge-stock">S</span>
+                                    <span class="badge badge-stock">M</span>
+                                    <span class="badge badge-stock">L</span>
+                                    <span class="badge badge-agotado">XL</span>
+                                </div>
+                                <p class="precio-card mb-3">$5.000</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="1"
+                                    data-nombre="Crimson Ghost Tee"
+                                    data-precio="5000"
+                                    data-img="img/walk-among-us-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col producto-item" data-tipo="remera" data-precio="5500" data-nombre="Walk Among Us Tee">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/earth-ad-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/earth-ad-tablet.jpg">
+                                <img src="img/earth-ad-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Remera Walk Among Us de The Misfits, portada del álbum 1982">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Walk Among Us Tee</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Remera / Negro</p>
+                                <p class="card-text">El álbum de 1982 en tu pecho. Estampado frontal y trasero. Fit clásico unisex.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-stock">S</span>
+                                    <span class="badge badge-stock">M</span>
+                                    <span class="badge badge-stock">L</span>
+                                    <span class="badge badge-stock">XL</span>
+                                </div>
+                                <p class="precio-card mb-3">$5.500</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="2"
+                                    data-nombre="Walk Among Us Tee"
+                                    data-precio="5500"
+                                    data-img="img/earth-ad-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col producto-item" data-tipo="hoodie" data-precio="8500" data-nombre="Skull Logo Hoodie">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/famous-monsters-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/famous-monsters-tablet.jpg">
+                                <img src="img/famous-monsters-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Hoodie con logo de The Misfits, negro con capucha">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Skull Logo Hoodie</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Hoodie / Negro</p>
+                                <p class="card-text">Hoodie de algodón con capucha. Logo Crimson Ghost bordado en el pecho y estampado en la espalda.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-agotado">XS</span>
+                                    <span class="badge badge-stock">S</span>
+                                    <span class="badge badge-stock">M</span>
+                                    <span class="badge badge-stock">L</span>
+                                    <span class="badge badge-stock">XL</span>
+                                    <span class="badge badge-stock">XXL</span>
+                                </div>
+                                <p class="precio-card mb-3">$8.500</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="3"
+                                    data-nombre="Skull Logo Hoodie"
+                                    data-precio="8500"
+                                    data-img="img/famous-monsters-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col producto-item" data-tipo="remera" data-precio="5000" data-nombre="Earth A.D. Tee">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/static-age-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/static-age-tablet.jpg">
+                                <img src="img/static-age-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Remera Earth AD de The Misfits, portada del álbum hardcore">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Earth A.D. Tee</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Remera / Negro</p>
+                                <p class="card-text">El lado más duro de los Misfits en formato tela. Corte oversized disponible en todos los talles.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-stock">XS</span>
+                                    <span class="badge badge-stock">S</span>
+                                    <span class="badge badge-stock">M</span>
+                                    <span class="badge badge-agotado">L</span>
+                                    <span class="badge badge-stock">XL</span>
+                                </div>
+                                <p class="precio-card mb-3">$5.000</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="4"
+                                    data-nombre="Earth A.D. Tee"
+                                    data-precio="5000"
+                                    data-img="img/static-age-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col producto-item" data-tipo="remera" data-precio="5200" data-nombre="Static Age Tee">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/american-psycho-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/american-psycho-tablet.jpg">
+                                <img src="img/american-psycho-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Remera Static Age de The Misfits, primer álbum de la banda">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Static Age Tee</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Remera / Negro</p>
+                                <p class="card-text">El debut que nunca se lanzó a tiempo. Ahora en tu talle. Impresión doble cara en tinta blanca.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-stock">S</span>
+                                    <span class="badge badge-stock">M</span>
+                                    <span class="badge badge-stock">L</span>
+                                    <span class="badge badge-stock">XL</span>
+                                    <span class="badge badge-stock">XXL</span>
+                                </div>
+                                <p class="precio-card mb-3">$5.200</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="5"
+                                    data-nombre="Static Age Tee"
+                                    data-precio="5200"
+                                    data-img="img/american-psycho-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col producto-item" data-tipo="accesorio" data-precio="3500" data-nombre="Patch Set Misfits">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/collection-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/collection-tablet.jpg">
+                                <img src="img/collection-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Set de parches bordados de The Misfits con logos y calaveras">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h3 class="card-title mb-0">Patch Set Misfits</h3>
+                                    <span class="badge badge-stock ms-2">Stock</span>
+                                </div>
+                                <p class="card-subtitle mb-2">Accesorio / Set x4</p>
+                                <p class="card-text">Cuatro parches bordados para customizar tu ropa. Incluye Crimson Ghost, logo, Danzig y skull.</p>
+                                <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                                    <span class="badge badge-stock">Talle único</span>
+                                </div>
+                                <p class="precio-card mb-3">$3.500</p>
+                                <button class="btn btn-danger mt-auto agregar-carrito"
+                                    data-id="6"
+                                    data-nombre="Patch Set Misfits"
+                                    data-precio="3500"
+                                    data-img="img/collection-mobile.jpg">
+                                    <i class="bi bi-bag-plus me-1"></i> Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Offcanvas carrito -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCarrito" aria-labelledby="offcanvasCarritoLabel">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title" id="offcanvasCarritoLabel"><i class="bi bi-bag me-2"></i>Tu carrito</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="carritoItems" class="flex-grow-1">
+                <div class="carrito-vacio" id="carritoVacio">
+                    <i class="bi bi-bag-x"></i>
+                    <p>Tu carrito está vacío</p>
+                </div>
+            </div>
+            <div class="mt-3 pt-3 border-top border-secondary">
+                <p class="carrito-total-label">Total</p>
+                <p class="carrito-total-valor mb-3">$<span id="carritoTotal">0</span></p>
+                <button class="btn btn-danger w-100" type="button">Finalizar compra</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4 footer-cols">
+                <div class="col-12 col-md-4">
+                    <p class="footer-brand">&#128128; The Misfits</p>
+                    <p class="footer-desc">Horror punk desde Lodi, New Jersey. Est. 1977. Cuatro décadas de caos, calaveras y canciones que no se olvidan.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="footer-heading">Páginas</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Discografía</a></li>
+                        <li><a href="integrantes.html">Integrantes</a></li>
+                        <li><a href="legado.html">Legado</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="carrito.html">Tienda</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="footer-heading">Contacto</h3>
+                    <ul class="list-unstyled footer-info">
+                        <li><i class="bi bi-envelope-fill"></i> info@themisfits.com</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> Lodi, New Jersey, USA</li>
+                        <li><i class="bi bi-clock-fill"></i> Lun–Vie 10:00–18:00</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h3 class="footer-heading">Seguinos</h3>
+                    <ul class="list-unstyled d-flex redes">
+                        <li><a href="https://www.instagram.com/" target="_blank" aria-label="Instagram de The Misfits"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="https://www.youtube.com/" target="_blank" aria-label="YouTube de The Misfits"><i class="bi bi-youtube"></i></a></li>
+                        <li><a href="https://www.facebook.com/" target="_blank" aria-label="Facebook de The Misfits"><i class="bi bi-facebook"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Natalia María Ortino / Diseño Gráfico Digital / 5to cuatrimestre / Escuela Da Vinci</p>
+                <p class="footer-copy">&copy; 2025 The Misfits Fansite. Sitio no oficial creado con fines educativos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animaciones.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discografía completa de The Misfits. Explorá todos sus álbumes de estudio, compilaciones y EPs del horror punk.">
+    <meta name="keywords"
+        content="The Misfits discografía, Walk Among Us, Earth AD, Famous Monsters, American Psycho, horror punk álbumes">
+    <title>The Misfits | Discografía</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Creepster&family=Oswald:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">&#128128; The Misfits</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="productos.html">Discografía</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="integrantes.html">Integrantes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="legado.html">Legado</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="carrito.html">Tienda</a>
+                        </li>
+                        <li class="nav-item ms-md-1">
+                            <button class="btn btn-outline-danger btn-carrito-nav" type="button"
+                                data-bs-toggle="offcanvas" data-bs-target="#offcanvasCarrito"
+                                aria-controls="offcanvasCarrito" aria-label="Ver carrito de compras">
+                                <i class="bi bi-bag"></i>
+                                <span id="contador-carrito">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Banner -->
+        <section class="banner-pagina" aria-label="Encabezado de la sección discografía">
+            <div class="container">
+                <h1>Discografía</h1>
+
+                <p>Cuatro décadas de horror punk en cada surco</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumb -->
+        <nav aria-label="Ruta de navegación" class="breadcrumb-nav">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Discografía</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- Discografía completa -->
+        <section id="discografia" class="fade-in watermark" data-text="MISFITS" style="position:relative">
+            <img src="img/sticker-03.png" class="sticker-gif sticker-png"
+                style="width:300px; top:-300px; right:3%" alt="" aria-hidden="true">
+            <img src="img/sticker-04.gif" class="sticker-gif sticker-d d-none d-md-block"
+                style="width:120px; bottom:30px; left:2%" alt="" aria-hidden="true">
+            <div class="container">
+                <span class="tag tag-r">1977 / presente</span>
+                <h2>Álbumes completos</h2>
+                <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 list-unstyled">
+
+                    <!-- Static Age -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/static-age-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/static-age-tablet.jpg">
+                                <img src="img/static-age-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Static Age de The Misfits, grabado en 1978 y lanzado en 1996">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Static Age</h3>
+                                <p class="card-subtitle mb-2">1978 / Grabación original</p>
+                                <p class="card-text">Grabado en 1978 pero lanzado en 1996, muestra los primeros
+                                    experimentos del horror punk.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Static Age"
+                                    data-año="Grabado en 1978 · Lanzado en 1996"
+                                    data-descripcion="Grabado en 1978 por los Misfits junto a Glenn Danzig, este álbum quedó inédito durante casi dos décadas por conflictos con el sello. Su lanzamiento en 1996 completó el rompecabezas de la era clásica de la banda."
+                                    data-tracks="Static Age,TV Casualty,Some Kinda Hate,Last Caress,Return of the Fly,Teenagers from Mars,Come Back,Angelfuck,Hollywood Babylon,Mephisto Waltz,Theme for a Jackal">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Walk Among Us -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/walk-among-us-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/walk-among-us-tablet.jpg">
+                                <img src="img/walk-among-us-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Walk Among Us de The Misfits, primer álbum de estudio 1982">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Walk Among Us</h3>
+                                <p class="card-subtitle mb-2">1982 / Álbum de estudio</p>
+                                <p class="card-text">El debut oficial. Once canciones que definen el horror punk para
+                                    siempre.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Walk Among Us" data-año="1982"
+                                    data-descripcion="El primer álbum de estudio oficial de The Misfits, lanzado en marzo de 1982. Con canciones en menos de veinticinco minutos, la banda condensó toda su visión del horror punk en un formato urgente e irrepetible."
+                                    data-tracks="20 Eyes,I Turned Into a Martian,All Hell Breaks Loose,Vampira,Nike-A-Go-Go,Hateful Hate,Mommy Can I Go Out and Kill Tonight,Night of the Living Dead,Skulls,Violent World,Devils Whorehouse,Astro Zombies,Braineaters">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Earth A.D. -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/earth-ad-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/earth-ad-tablet.jpg">
+                                <img src="img/earth-ad-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Earth AD Wolfs Blood de The Misfits, 1982">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Earth A.D. / Wolfs Blood</h3>
+                                <p class="card-subtitle mb-2">1982 / Hardcore punk</p>
+                                <p class="card-text">Más oscuro, más rápido, más extremo. El sonido hardcore en su
+                                    máxima expresión.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Earth A.D. / Wolfs Blood" data-año="1982"
+                                    data-descripcion="El segundo y último álbum de la era Danzig empujó los límites hacia el hardcore más extremo. Este disco influyó directamente en el thrash metal emergente y en generaciones de bandas de metal extremo."
+                                    data-tracks="Queen Wasp,Devilock,Death Comes Ripping,Green Hell,Wolfs Blood,The Sorcerer,We Bite,Mommy Can I Go Out and Kill Tonight,Bloodfeast,Hellhound">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Evilive -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/evilive-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/evilive-tablet.jpg">
+                                <img src="img/evilive-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Evilive de The Misfits, álbum en vivo grabado en 1982">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Evilive</h3>
+                                <p class="card-subtitle mb-2">1982 / Álbum en vivo</p>
+                                <p class="card-text">La energía cruda de los Misfits en vivo, capturada en su momento
+                                    más salvaje.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Evilive" data-año="1982"
+                                    data-descripcion="Grabado en vivo en Irving Plaza, Nueva York, este EP captura la intensidad de los Misfits sobre el escenario durante la era dorada de la banda. Un documento histórico del punk neoyorquino."
+                                    data-tracks="London Dungeon,Attitude,Bullet,Violent World,Who Killed Marilyn">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Famous Monsters -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/famous-monsters-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/famous-monsters-tablet.jpg">
+                                <img src="img/famous-monsters-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Famous Monsters de The Misfits, 1996 - primer álbum post-Danzig">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Famous Monsters</h3>
+                                <p class="card-subtitle mb-2">1996 / El regreso</p>
+                                <p class="card-text">El esperado regreso de los Misfits tras más de una década de
+                                    silencio.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Famous Monsters" data-año="1996"
+                                    data-descripcion="Primer álbum de la era post-Danzig, con Jerry Only como líder y Michale Graves en voz. El regreso fue saludado como un retorno honorable a las raíces del horror punk, manteniendo la estética icónica de los Misfits."
+                                    data-tracks="Kong at the Gates,The Forbidden Zone,Lost in Space,Dust to Dust,Scream!,Saturday Night,Dig Up Her Bones,Shining,It's Alive,Descending Angel,The Haunting,Helena,Hate the Living Love the Dead,Crawling Eye,Witch Hunt">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- American Psycho -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/american-psycho-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/american-psycho-tablet.jpg">
+                                <img src="img/american-psycho-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada American Psycho de The Misfits, 1997">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">American Psycho</h3>
+                                <p class="card-subtitle mb-2">1997 / Álbum de estudio</p>
+                                <p class="card-text">El segundo disco de la nueva era consolida la formación con un
+                                    sonido accesible sin perder ferocidad.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="American Psycho" data-año="1997"
+                                    data-descripcion="Segundo álbum de la era Graves, con una producción más pulida. El disco incluye algunas de las canciones más conocidas de la era moderna de los Misfits y confirma la vigencia del horror punk en los 90."
+                                    data-tracks="Abominable Dr. Phibes,American Psycho,Speak of the Devil,Walk Among Us,The Hunger,From Hell They Came,Dig Up Her Bones,Witchcraft,The Haunting,Mars Attacks!,Crimson Ghost,Resurrection,This Island Earth">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- The Devil's Rain -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/devils-rain-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/devils-rain-tablet.jpg">
+                                <img src="img/devils-rain-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada The Devil's Rain de The Misfits, 2011 con Doyle de regreso en guitarra">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">The Devil's Rain</h3>
+                                <p class="card-subtitle mb-2">2011 / Álbum de estudio</p>
+                                <p class="card-text">El tercer trabajo de la era moderna, con Doyle de regreso y el
+                                    sonido más oscuro desde Earth A.D.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="The Devil's Rain" data-año="2011"
+                                    data-descripcion="Con la reunión de Jerry Only y Doyle Wolfgang von Frankenstein, este álbum marca el regreso del sonido más oscuro y pesado de los Misfits. Fusiona el horror punk clásico con el metal moderno."
+                                    data-tracks="The Devil's Rain,Vivid Red,Land of the Dead,Twilight of the Dead,Unexplained,Jack the Ripper,Where Do They Go,Father,Curse of the Mummy's Hand,The Black Hole,Monkey's Paw,Ghoul's Night Out,Halloween II">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Collection I -->
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/collection-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/collection-tablet.jpg">
+                                <img src="img/collection-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada Collection I de The Misfits, compilación de singles y rarezas de 1986">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Collection I</h3>
+                                <p class="card-subtitle mb-2">1986 / Compilación</p>
+                                <p class="card-text">La compilación esencial que reúne los singles y rarezas más
+                                    buscados de la era clásica.</p>
+                                <button type="button" class="btn btn-danger mt-auto" data-bs-toggle="modal"
+                                    data-bs-target="#modalAlbum" data-titulo="Collection I" data-año="1986"
+                                    data-descripcion="Compilación fundamental de la era Danzig que reúne singles, B-sides y tracks de difícil acceso. Durante años fue la única manera de conseguir mucho del material clásico de los Misfits en un solo lugar."
+                                    data-tracks="Cough/Cool,She,Hollywood Babylon,Bullet,Horror Business,Teenagers from Mars,Night of the Living Dead,London Dungeon,Attitude,Hybrid Moments,We Are 138,Astro Zombies">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal álbum -->
+    <div class="modal fade" id="modalAlbum" tabindex="-1" aria-labelledby="modalAlbumTitulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="modalAlbumTitulo">Título del álbum</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalAño" class="text-danger fw-bold mb-3"
+                        style="font-family: 'Oswald', sans-serif; letter-spacing: 1px;"></p>
+                    <p id="modalDesc" class="mb-4"></p>
+                    <h3>Tracklist</h3>
+                    <ul id="modalTracks" class="list-group list-group-flush"></ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-danger" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offcanvas carrito -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCarrito" aria-labelledby="offcanvasCarritoLabel">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title" id="offcanvasCarritoLabel"><i class="bi bi-bag me-2"></i>Tu carrito</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="carritoItems" class="flex-grow-1">
+                <div class="carrito-vacio" id="carritoVacio">
+                    <i class="bi bi-bag-x"></i>
+                    <p>Tu carrito está vacío</p>
+                </div>
+            </div>
+            <div class="mt-3 pt-3 border-top border-secondary">
+                <p class="carrito-total-label">Total</p>
+                <p class="carrito-total-valor mb-3">$<span id="carritoTotal">0</span></p>
+                <a href="carrito.html" class="btn btn-danger w-100">Finalizar compra</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4 footer-cols">
+                <div class="col-12 col-md-4">
+                    <p class="footer-brand">&#128128; The Misfits</p>
+                    <p class="footer-desc">Horror punk desde Lodi, New Jersey. Est. 1977. Cuatro décadas de caos,
+                        calaveras y canciones que no se olvidan.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="footer-heading">Páginas</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Discografía</a></li>
+                        <li><a href="integrantes.html">Integrantes</a></li>
+                        <li><a href="legado.html">Legado</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="carrito.html">Tienda</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="footer-heading">Contacto</h3>
+                    <ul class="list-unstyled footer-info">
+                        <li><i class="bi bi-envelope-fill"></i> info@themisfits.com</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> Lodi, New Jersey, USA</li>
+                        <li><i class="bi bi-clock-fill"></i> Lun–Vie 10:00–18:00</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h3 class="footer-heading">Seguinos</h3>
+                    <ul class="list-unstyled d-flex redes">
+                        <li><a href="https://www.instagram.com/" target="_blank"
+                                aria-label="Instagram de The Misfits"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="https://www.youtube.com/" target="_blank" aria-label="YouTube de The Misfits"><i
+                                    class="bi bi-youtube"></i></a></li>
+                        <li><a href="https://www.facebook.com/" target="_blank" aria-label="Facebook de The Misfits"><i
+                                    class="bi bi-facebook"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Natalia María Ortino / Diseño Gráfico Digital / 5to cuatrimestre / Escuela Da Vinci</p>
+                <p class="footer-copy">&copy; 2025 The Misfits Fansite. Sitio no oficial creado con fines educativos.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animaciones.js"></script>
+    <script src="js/modal-albumes.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+
+</html>

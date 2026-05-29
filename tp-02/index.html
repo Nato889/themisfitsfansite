@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="The Misfits - la banda pionera del horror punk. Explorá su discografía, historia y ponete en contacto.">
+    <meta name="keywords" content="The Misfits, horror punk, discografía, Glenn Danzig, punk, Walk Among Us, Earth AD">
+    <title>The Misfits | Inicio</title>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">&#128128; The Misfits</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="productos.html">Discografía</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="integrantes.html">Integrantes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="legado.html">Legado</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="carrito.html">Tienda</a>
+                        </li>
+                        <li class="nav-item ms-md-1">
+                            <button class="btn btn-outline-danger btn-carrito-nav" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCarrito" aria-controls="offcanvasCarrito" aria-label="Ver carrito de compras">
+                                <i class="bi bi-bag"></i>
+                                <span id="contador-carrito">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero: carrusel principal -->
+        <section id="hero" aria-label="Carrusel de imágenes destacadas">
+            <div id="carouselHero" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1: The Misfits"></button>
+                    <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="1"
+                        aria-label="Slide 2: Walk Among Us"></button>
+                    <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="2"
+                        aria-label="Slide 3: Cuatro décadas de punk"></button>
+                </div>
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <picture>
+                            <source media="(max-width: 556px)" srcset="img/hero-1-mobile.jpg">
+                            <source media="(max-width: 991px)" srcset="img/hero-1-tablet.jpg">
+                            <img src="img/hero-1-desktop.jpg" class="d-block w-100 img-fluid"
+                                alt="The Misfits en vivo / energía punk en el escenario">
+                        </picture>
+                        <div class="carousel-caption">
+                            <h1 lang="en">The Misfits</h1>
+                            <p>Punk / Horror / Caos. <span lang="en">Est. 1977</span></p>
+                            <a href="productos.html" class="btn btn-danger">Ver discografía</a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <picture>
+                            <source media="(max-width: 556px)" srcset="img/hero-2-mobile.jpg">
+                            <source media="(max-width: 991px)" srcset="img/hero-2-tablet.jpg">
+                            <img src="img/hero-2-desktop.jpg" class="d-block w-100 img-fluid"
+                                alt="Portada del álbum Walk Among Us / calavera icónica de The Misfits sobre fondo negro">
+                        </picture>
+                        <div class="carousel-caption">
+                            <h2 lang="en">Walk Among Us</h2>
+                            <p>El álbum que lo cambió todo / 1982.</p>
+                            <a href="productos.html" class="btn btn-danger">Ver álbum</a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <picture>
+                            <source media="(max-width: 556px)" srcset="img/hero-3-mobile.jpg">
+                            <source media="(max-width: 991px)" srcset="img/hero-3-tablet.jpg">
+                            <img src="img/hero-3-desktop.jpg" class="d-block w-100 img-fluid"
+                                alt="Glenn Danzig en los primeros años de The Misfits en New Jersey">
+                        </picture>
+                        <div class="carousel-caption">
+                            <h2>Cuatro décadas de punk</h2>
+                            <p>Desde Nueva Jersey al mundo entero.</p>
+                            <a href="contacto.html" class="btn btn-danger">Conocer la historia</a>
+                        </div>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Sobre la banda -->
+        <section id="sobre" class="fade-in" style="position:relative">
+            <img src="img/sticker-ghost.gif"
+                 class="sticker-gif sticker-r d-none d-md-block"
+                 style="width:280px; top:24px; right:4%"
+                 alt=""
+                 aria-hidden="true">
+            <div class="container">
+                <span class="tag" lang="en">Est. 1977 / New Jersey</span>
+                <h2>Sobre la banda</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-5">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/banda-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/banda-tablet.jpg">
+                                <img src="img/banda-desktop.jpg" class="img-fluid"
+                                    alt="The Misfits - formación original con Glenn Danzig y Jerry Only, Lodi New Jersey 1979">
+                            </picture>
+                            <figcaption><span lang="en">The Misfits</span>, Lodi, <span lang="en">New Jersey</span>,
+                                1979</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-12 col-md-7">
+                        <p>Formados en Lodi, Nueva Jersey en 1977 por Glenn Danzig y Manny Martínez, <span lang="en">The
+                                Misfits</span> fusionaron la velocidad y la rabia del punk con imágenes del cine de
+                            terror clase B, creando un sonido y una estética que nadie había visto antes.</p>
+                        <p class="d-none d-md-block">Con canciones que combinaban melodías pegadizas y letras oscuras inspiradas en películas de
+                            horror, la banda definió el subgénero conocido como <em>horror punk</em> y dejó una huella
+                            imborrable en la historia del rock internacional.</p>
+                        <p class="d-none d-md-block">Desde su primer single en 1977 hasta sus presentaciones masivas décadas después, los Misfits
+                            demostraron que la provocación y el talento pueden ir de la mano cuando la visión artística
+                            es auténtica y sin concesiones.</p>
+                        <a href="contacto.html" class="btn btn-outline-danger mt-2">Conocer la historia completa</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Divisor roto -->
+        <div class="divisor-roto divisor-nm" aria-hidden="true"></div>
+
+        <!-- Integrantes -->
+        <section id="integrantes" class="fade-in">
+            <div class="container">
+                <span class="tag" lang="en">Horror Punk / Formación clásica</span>
+                <h2>Los integrantes</h2>
+
+                <!-- carrusel para mobile -->
+                <div class="carousel-3d-wrapper d-md-none">
+                <div id="carouselIntegrantes" class="carousel slide carousel-integrantes" data-bs-ride="false" aria-label="Integrantes de The Misfits">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselIntegrantes" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Glenn Danzig"></button>
+                        <button type="button" data-bs-target="#carouselIntegrantes" data-bs-slide-to="1" aria-label="Jerry Only"></button>
+                        <button type="button" data-bs-target="#carouselIntegrantes" data-bs-slide-to="2" aria-label="Doyle Wolfgang"></button>
+                    </div>
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="card-integrante">
+                                <figure class="integrante-foto">
+                                    <picture>
+                                        <source media="(max-width: 556px)" srcset="img/danzig-mobile.jpg">
+                                        <source media="(max-width: 991px)" srcset="img/danzig-tablet.jpg">
+                                        <img src="img/danzig-desktop.jpg" alt="Glenn Danzig" class="img-fluid">
+                                    </picture>
+                                </figure>
+                                <span class="numero-integrante">01</span>
+                                <h3>Glenn Danzig</h3>
+                                <p class="rol-integrante">Voz / Letras / Piano</p>
+                                <p>Fundador del horror punk. Voz y compositor de los Misfits hasta 1983.</p>
+                                <a href="integrantes.html" class="btn btn-outline-danger btn-sm mt-3">Ver más</a>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card-integrante">
+                                <figure class="integrante-foto">
+                                    <picture>
+                                        <source media="(max-width: 556px)" srcset="img/jerry-only-mobile.jpg">
+                                        <source media="(max-width: 991px)" srcset="img/jerry-only-tablet.jpg">
+                                        <img src="img/jerry-only-desktop.jpg" alt="Jerry Only" class="img-fluid">
+                                    </picture>
+                                </figure>
+                                <span class="numero-integrante">02</span>
+                                <h3>Jerry Only</h3>
+                                <p class="rol-integrante">Bajo / Voz</p>
+                                <p>El único presente en todas las etapas. Guardián del legado Misfits.</p>
+                                <a href="integrantes.html" class="btn btn-outline-danger btn-sm mt-3">Ver más</a>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="card-integrante">
+                                <figure class="integrante-foto">
+                                    <picture>
+                                        <source media="(max-width: 556px)" srcset="img/doyle-mobile.jpg">
+                                        <source media="(max-width: 991px)" srcset="img/doyle-tablet.jpg">
+                                        <img src="img/doyle-desktop.jpg" alt="Doyle Wolfgang" class="img-fluid">
+                                    </picture>
+                                </figure>
+                                <span class="numero-integrante">03</span>
+                                <h3>Doyle Wolfgang</h3>
+                                <p class="rol-integrante">Guitarra</p>
+                                <p>El guitarrista que completó el sonido clásico. Regresó en 2016.</p>
+                                <a href="integrantes.html" class="btn btn-outline-danger btn-sm mt-3">Ver más</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselIntegrantes" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselIntegrantes" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+                </div>
+
+                <!-- versión tablet y desktop -->
+                <div class="row g-4 d-none d-md-flex">
+
+                    <div class="col-md-4">
+                        <div class="card-integrante">
+                            <figure class="integrante-foto">
+                                <picture>
+                                    <source media="(max-width: 556px)" srcset="img/danzig-mobile.jpg">
+                                    <source media="(max-width: 991px)" srcset="img/danzig-tablet.jpg">
+                                    <img src="img/danzig-desktop.jpg" alt="Glenn Danzig, voz y fundador de The Misfits" class="img-fluid">
+                                </picture>
+                            </figure>
+                            <span class="numero-integrante">01</span>
+                            <h3>Glenn Danzig</h3>
+                            <p class="rol-integrante">Voz / Letras / Piano</p>
+                            <p>Fundador y principal compositor. Su voz grave y poderosa, combinada con letras que
+                                fusionan horror, romance y ciencia ficción, definió la identidad de los Misfits.
+                                Abandonó la banda en 1983 para formar Samhain y luego Danzig.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card-integrante">
+                            <figure class="integrante-foto">
+                                <picture>
+                                    <source media="(max-width: 556px)" srcset="img/jerry-only-mobile.jpg">
+                                    <source media="(max-width: 991px)" srcset="img/jerry-only-tablet.jpg">
+                                    <img src="img/jerry-only-desktop.jpg" alt="Jerry Only, bajista de The Misfits" class="img-fluid">
+                                </picture>
+                            </figure>
+                            <span class="numero-integrante">02</span>
+                            <h3>Jerry Only</h3>
+                            <p class="rol-integrante">Bajo · Voz</p>
+                            <p>Único miembro presente en todas las etapas de la banda. Guardián del legado y responsable
+                                de las reuniones de 1996 y 2016. Su imagen con el devilock es uno de los íconos del
+                                horror punk.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card-integrante">
+                            <figure class="integrante-foto">
+                                <picture>
+                                    <source media="(max-width: 556px)" srcset="img/doyle-mobile.jpg">
+                                    <source media="(max-width: 991px)" srcset="img/doyle-tablet.jpg">
+                                    <img src="img/doyle-desktop.jpg" alt="Doyle Wolfgang von Frankenstein, guitarrista de The Misfits" class="img-fluid">
+                                </picture>
+                            </figure>
+                            <span class="numero-integrante">03</span>
+                            <h3>Doyle Wolfgang</h3>
+                            <p class="rol-integrante">Guitarra</p>
+                            <p>Hermano de Jerry Only, se incorporó en 1980 con apenas 16 años. Su estilo agresivo y
+                                potente completó el sonido de la formación clásica. Regresó junto a Danzig en la reunión
+                                histórica de 2016.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Divisor roto -->
+        <div class="divisor-roto divisor-n" aria-hidden="true"></div>
+
+        <!-- Álbumes destacados -->
+        <section id="destacados" class="fade-in watermark" data-text="PUNK">
+            <div class="container">
+                <span class="tag tag-r">Discografía seleccionada</span>
+                <h2>Álbumes destacados</h2>
+                <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 list-unstyled">
+
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/walk-among-us-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/walk-among-us-tablet.jpg">
+                                <img src="img/walk-among-us-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada del álbum Walk Among Us de The Misfits, 1982 - calavera sobre fondo negro">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Walk Among Us</h3>
+                                <p class="card-subtitle mb-2">1982 / Primer álbum de estudio</p>
+                                <p class="card-text texto-mobile-breve">El debut oficial que definió el horror punk. Once canciones que
+                                    combinan velocidad punk con letras inspiradas en el cine de terror.</p>
+                                <a href="productos.html" class="btn btn-danger mt-auto">Ver álbum</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/earth-ad-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/earth-ad-tablet.jpg">
+                                <img src="img/earth-ad-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada del álbum Earth AD Wolfs Blood de The Misfits, 1982 - oscuro y agresivo">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Earth A.D. / Wolfs Blood</h3>
+                                <p class="card-subtitle mb-2">1982 / Hardcore punk</p>
+                                <p class="card-text texto-mobile-breve">Más oscuro, más rápido y más agresivo. El segundo álbum empujó los
+                                    límites del hardcore punk mezclándolo con ciencia ficción.</p>
+                                <a href="productos.html" class="btn btn-danger mt-auto">Ver álbum</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col">
+                        <div class="card h-100">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/famous-monsters-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="img/famous-monsters-tablet.jpg">
+                                <img src="img/famous-monsters-desktop.jpg" class="card-img-top img-fluid"
+                                    alt="Portada del álbum Famous Monsters de The Misfits, 1996 - el regreso de la banda">
+                            </picture>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title" lang="en">Famous Monsters</h3>
+                                <p class="card-subtitle mb-2">1996 / El regreso</p>
+                                <p class="card-text texto-mobile-breve">El esperado regreso de los Misfits tras más de una década de
+                                    silencio. Jerry Only lidera una nueva formación con el espíritu intacto.</p>
+                                <a href="productos.html" class="btn btn-danger mt-auto">Ver álbum</a>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+        <!-- Divisor roto -->
+        <div class="divisor-roto divisor-nm" aria-hidden="true"></div>
+
+        <!-- Legado -->
+        <section id="legado" class="fade-in watermark" data-text="LEGACY">
+
+            <img src="img/sticker-calavera.gif"
+                 class="sticker-gif d-none d-md-block"
+                 style="width:200px; bottom:24px; right:4%"
+                 alt=""
+                 aria-hidden="true">
+            <div class="container">
+                <span class="tag tag-r">Su huella</span>
+                <h2>El legado</h2>
+                <div class="row g-4 text-center mb-5">
+
+                    <div class="col-6 col-md-3">
+                        <p class="stat-numero">1977</p>
+                        <p class="stat-label">Año de fundación</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="stat-numero">100+</p>
+                        <p class="stat-label">Canciones grabadas</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="stat-numero">3</p>
+                        <p class="stat-label">Álbumes clásicos</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <p class="stat-numero">40+</p>
+                        <p class="stat-label">Años de historia</p>
+                    </div>
+
+                </div>
+                <blockquote class="cita-legado">
+                    <p>"Empecé los Misfits para hacer música que sonara como si viniera de otra dimensión. Y creo que lo
+                        logramos."</p>
+                    <cite>Glenn Danzig</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Divisor roto -->
+        <div class="divisor-roto divisor-n" aria-hidden="true"></div>
+
+        <!-- Galería promocional -->
+        <section id="galeria" class="fade-in" aria-label="Galería de imágenes de The Misfits">
+            <div class="container">
+                <span class="tag tag-r">Archivo visual</span>
+                <h2>Galería</h2>
+                <ul class="row g-2 row-cols-2 row-cols-md-3 row-cols-lg-4 list-unstyled" id="galeriaModal">
+
+                    <li class="col">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/banda-desktop.jpg" data-caption="The Misfits — formación original, 1979">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/banda-mobile.jpg">
+                                <img src="img/banda-tablet.jpg" class="img-fluid" alt="The Misfits formación original 1979">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/walk-among-us-desktop.jpg" data-caption="Walk Among Us — 1982">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/walk-among-us-mobile.jpg">
+                                <img src="img/walk-among-us-tablet.jpg" class="img-fluid" alt="Portada Walk Among Us 1982">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/earth-ad-desktop.jpg" data-caption="Earth A.D. / Wolfs Blood — 1982">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/earth-ad-mobile.jpg">
+                                <img src="img/earth-ad-tablet.jpg" class="img-fluid" alt="Portada Earth AD 1982">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/famous-monsters-desktop.jpg" data-caption="Famous Monsters — 1999">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/famous-monsters-mobile.jpg">
+                                <img src="img/famous-monsters-tablet.jpg" class="img-fluid" alt="Portada Famous Monsters 1999">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col d-none d-md-block">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/american-psycho-desktop.jpg" data-caption="American Psycho — 1997">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/american-psycho-mobile.jpg">
+                                <img src="img/american-psycho-tablet.jpg" class="img-fluid" alt="Portada American Psycho 1997">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col d-none d-md-block">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/static-age-desktop.jpg" data-caption="Static Age — 1978">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/static-age-mobile.jpg">
+                                <img src="img/static-age-tablet.jpg" class="img-fluid" alt="Portada Static Age 1978">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col d-none d-lg-block">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/historia-desktop.jpg" data-caption="Formación clásica — 1982">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/historia-mobile.jpg">
+                                <img src="img/historia-desktop.jpg" class="img-fluid" alt="Formación clásica 1982">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                    <li class="col d-none d-lg-block">
+                        <a class="galeria-item" href="#" data-bs-toggle="modal" data-bs-target="#modalGaleria" data-img="img/collection-desktop.jpg" data-caption="Collection — compilación">
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="img/collection-mobile.jpg">
+                                <img src="img/collection-desktop.jpg" class="img-fluid" alt="Portada Collection compilación">
+                            </picture>
+                            <div class="galeria-overlay"><i class="bi bi-zoom-in"></i></div>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+        <!-- modal galería -->
+        <div class="modal fade" id="modalGaleria" tabindex="-1" aria-labelledby="modalGaleriaLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content bg-black border-0">
+                    <div class="modal-header border-0 pb-0">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar galería"></button>
+                    </div>
+                    <div class="modal-body text-center pt-0 pb-2">
+                        <img id="galeriaImgGrande" src="" alt="" class="img-fluid">
+                    </div>
+                    <div class="modal-footer border-0 pt-0 justify-content-center">
+                        <p id="galeriaCaptionTexto" class="text-white opacity-75 mb-0" style="font-family:'Oswald',sans-serif; letter-spacing:2px; font-size:0.8rem; text-transform:uppercase"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisor roto -->
+        <div class="divisor-roto divisor-nm" aria-hidden="true"></div>
+
+        <!-- CTA -->
+        <section id="cta" class="fade-in watermark" data-text="1977">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-7">
+                        <span class="tag">Horror punk</span>
+                        <h2>La discografía completa</h2>
+                        <div class="text-center d-md-none my-3">
+                            <img src="img/sticker-calavera2.gif"
+                                 class="sticker-gif-inline"
+                                 style="width:110px"
+                                 alt=""
+                                 aria-hidden="true">
+                        </div>
+                        <p>Explorá todos los álbumes, EPs y compilaciones de <span lang="en">The Misfits</span></p>
+                        <a href="productos.html" class="btn btn-outline-danger btn-lg">Ver discografía completa</a>
+                    </div>
+                    <div class="col-md-5 text-center d-none d-md-flex align-items-center justify-content-center">
+                        <img src="img/sticker-calavera2.gif"
+                             class="sticker-gif-inline"
+                             style="width:280px"
+                             alt=""
+                             aria-hidden="true">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- carrito lateral -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCarrito" aria-labelledby="offcanvasCarritoLabel">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title" id="offcanvasCarritoLabel"><i class="bi bi-bag me-2"></i>Tu carrito</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="carritoItems" class="flex-grow-1">
+                <div class="carrito-vacio" id="carritoVacio">
+                    <i class="bi bi-bag-x"></i>
+                    <p>Tu carrito está vacío</p>
+                </div>
+            </div>
+            <div class="mt-3 pt-3 border-top border-secondary">
+                <p class="carrito-total-label">Total</p>
+                <p class="carrito-total-valor mb-3">$<span id="carritoTotal">0</span></p>
+                <a href="carrito.html" class="btn btn-danger w-100">Finalizar compra</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4 footer-cols">
+                <div class="col-12 col-md-4">
+                    <p class="footer-brand">&#128128; The Misfits</p>
+                    <p class="footer-desc">Horror punk desde Lodi, New Jersey. Est. 1977. Cuatro décadas de caos, calaveras y canciones que no se olvidan.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h3 class="footer-heading">Páginas</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Discografía</a></li>
+                        <li><a href="integrantes.html">Integrantes</a></li>
+                        <li><a href="legado.html">Legado</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="carrito.html">Tienda</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="footer-heading">Contacto</h3>
+                    <ul class="list-unstyled footer-info">
+                        <li><i class="bi bi-envelope-fill"></i> info@themisfits.com</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> Lodi, New Jersey, USA</li>
+                        <li><i class="bi bi-clock-fill"></i> Lun–Vie 10:00–18:00</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h3 class="footer-heading">Seguinos</h3>
+                    <ul class="list-unstyled d-flex redes">
+                        <li><a href="https://www.instagram.com/" target="_blank" aria-label="Instagram de The Misfits"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="https://www.youtube.com/" target="_blank" aria-label="YouTube de The Misfits"><i class="bi bi-youtube"></i></a></li>
+                        <li><a href="https://www.facebook.com/" target="_blank" aria-label="Facebook de The Misfits"><i class="bi bi-facebook"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Natalia María Ortino / Diseño Gráfico Digital / 5to cuatrimestre / Escuela Da Vinci</p>
+                <p class="footer-copy">&copy; 2025 The Misfits Fansite. Sitio no oficial creado con fines educativos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animaciones.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+
+</html>
